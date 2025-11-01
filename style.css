@@ -1,0 +1,67 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 6px;
+}
+
+.effect-block,
+.list-item,
+.attrb,
+.create-form,
+.create-anim {
+    margin: 8px 0;
+}
+
+#panel {
+    background: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #eee;
+    margin-top: 8px;
+}
+
+#list {
+    margin-top: 8px;
+}
+
+img {
+    width: 120px;   
+    height: auto;  
+    border-radius: 6px; 
+}
+
+#box {
+    width: 80px;
+    height: 80px;
+    background: #b0f6c2;
+    border-radius: 6px;
+    position: relative;
+}
+
+.accordion {
+    margin-top: 10px;
+}
+
+.acc-header {
+    background: #efefef;
+    padding: 8px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.acc-body {
+    display: none;
+    padding: 8px;
+    border: 1px solid #eee;
+}
+
+button {
+    margin: 4px;
+}

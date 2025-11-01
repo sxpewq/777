@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Assignment 7</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Assignment 7</h1>
+        </header>
+
+        <main>
+            <section id="part1">
+                <h2>Part 1. Getting Started with jQuery </h2>
+                <p id="parg1">We fell in love in ocotber - girl in red</p>
+                <p class="note">Ten little niggers - Agatha Christie</p>
+                <button id="changeText">Change text</button>
+            </section>
+
+            <section id="part2">
+                <h2>Part 2.jQuery Effects</h2>
+
+                <div class="effect-block">
+                    <p id="visib">text</p>
+                    <button id="hideb">hide</button>
+                    <button id="showb">show</button>
+                    <button id="toggleb">toggle</button>
+                </div>
+
+                <div class="effect-block">
+                    <img id="fadeImg" src="cutecat.jpg" alt="placeholder">
+                    <br>
+                    <button id="fadeIn">fade in</button>
+                    <button id="fadeOut">fade out</button>
+                    <button id="fadeToggle">fade toggle</button>
+                </div>
+
+                <div class="effect-block">
+                    <button id="panelToggle">Toggle Panel</button>
+                    <div id="panel">cats are so adorable!!!</div>
+                </div>
+            </section>
+
+            <section id="part3">
+                <h2>Part 3. DOM Manipulation with jQuery</h2>
+                <div class="list-item">
+                    <ul id="songList">
+                        <li>Song 1</li>
+                        <li>Song 2</li>
+                    </ul>
+                    <button id="addStart">add to top</button>
+                    <button id="addEnd">add to end</button>
+                    <button id="remove">remove last</button>
+                </div>
+
+                <div class="attrb">
+                    <img id="imgChange" src="autumncat.jpg" alt="placeholder">
+                    <br>
+                    <button id="changeImg">change image</button>
+                    <p>
+                        <a id="dynamicLink" href="https://ru.pinterest.com" target="_blank">changeable link!</a>
+                    </p>
+                    <button id="changeLink">change link</button>
+                </div>
+
+                <div class="create-form">
+                    <form id="form">
+                        <label>name: <input id="nameInput" type="text"></label>
+                        <label>email: <input id="emailInput" type="email"></label>
+                    </form>
+                    <p>live preview: <span id="liveName">name</span> - <span id="liveEmail">email</span></p>
+                </div>
+            </section>
+
+            <section id="part4">
+                <h2>Part 4. Animations</h2>
+
+                <div class="create-anim">
+                    <div id="box"></div>
+                    <button id="grow">animate</button>
+                </div>
+
+                <div class="create-anim">
+                    <button id="sequence">animate step by step</button>
+                </div>
+
+                <div class="create-anim">
+                    <button id="combined">combined animate</button>
+                </div>
+            </section>
+
+            <section id="part5">
+                <div class="accordion">
+                    <div class="acc-item">
+                        <h4 class="acc-header">section 1: love cats</h4>
+                        <div class="acc-body">open section 2 to read interestng facts abouts cats!</div>
+                    </div>
+
+                    <div class="acc-item">
+                        <h4 class="acc-header">section 2: facts about cats</h4>
+                        <div class="acc-body">
+                            The oldest cat on record, Creme Puff, lived to be 38 years old. <br>
+                            The first and only cat to travel to space was a French stray named Félicette in 1963. <br>
+                            Each cat has a unique nose print, similar to a human fingerprint.
+                        </div>
+                    </div>
+
+                    <div class="acc-item">
+                        <h4 class="acc-header">section 3: cat breeds</h4>
+                        <div class="acc-body">
+                            Birman <br>
+                            British Longhair <br>
+                            German Rex <br>
+                            Munchkin <br>
+                            Persian <br>
+                            Scottish Fold
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
